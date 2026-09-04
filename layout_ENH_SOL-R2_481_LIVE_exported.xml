@@ -389,7 +389,7 @@
    <rebind input="js1_button83"/>
   </action>
   <action name="v_toggle_docking_request">
-   <rebind input="js1_button35"/>
+   <rebind input="js1_button35" activationMode="double_tap"/>
   </action>
  </actionmap>
  <actionmap name="spaceship_targeting">
